@@ -16,7 +16,18 @@
 
 **无需服务器 · 无需自备 OpenAI Key · 拉群即享 16 国语言每日晚报与 `/tr` 即时互译**
 
+🌐 **Official Web Hub**: [linguabriefbot.com](https://linguabriefbot.com) · 🤖 **Zero-Key MCP & RSS Hub**: [`/agent`](https://linguabriefbot.com/agent) · 📰 **Daily AI & OSS Channel**: [`@LinguaBriefDaily`](https://t.me/LinguaBriefDaily)
+
 </div>
+
+---
+
+## 🔗 开源生态联动矩阵 (Open-Source Ecosystem)
+
+- **[`BriskyGates/linguabrief`](https://github.com/BriskyGates/linguabrief)**（本仓库）：极简开源版 16 语社群晚报与即时互译核心（Cloudflare Workers + D1）。
+- **[`BriskyGates/aihot-telegram-bridge`](https://github.com/BriskyGates/aihot-telegram-bridge)**：零依赖将 AIHOT（`/api/v1`）与 LinguaBrief 双评聚簇精选流一键同步至 Telegram 频道与超级群 Forum Topics（内置免费 GitHub Actions 早报模板）。
+- **[`BriskyGates/telegram-chat-noise-filter`](https://github.com/BriskyGates/telegram-chat-noise-filter)**：面向大模型总结前置处理的零依赖两级群聊降噪、广告拦截与乒乓吵架折叠引擎。
+- **Hosted Flagship (`@LinguaBriefBot` · [linguabriefbot.com](https://linguabriefbot.com))**：完整商业托管版还内置 Bot API 10.2 群内 `/tr` 隐身回复、`Guest Mode` 免拉群访客速译、私聊 `/hot` + `/sub` 个人早报订阅、可检索 Mini App (`/app`)、公开 SEO 知识站 (`/wiki`) 与免密钥远程 Streamable HTTP MCP (`/api/mcp`)。
 
 ---
 
